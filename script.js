@@ -39,6 +39,7 @@ const translations = {
     "certs.eyebrow": "Education",
     "certs.title": "Certifications",
     "certs.view": "View certificate",
+    "certs.credly": "View on Credly",
     "contact.eyebrow": "Contact",
     "contact.title": "Get in touch"
   },
@@ -75,6 +76,7 @@ const translations = {
     "certs.eyebrow": "Formación",
     "certs.title": "Certificaciones",
     "certs.view": "Ver certificado",
+    "certs.credly": "Ver en Credly",
     "contact.eyebrow": "Contacto",
     "contact.title": "Hablemos"
   }

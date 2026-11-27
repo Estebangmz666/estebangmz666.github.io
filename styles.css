@@ -375,6 +375,12 @@ h3 {
   border: 1px solid var(--line);
 }
 
+.certificate-card img.certificate-badge {
+  width: min(100%, 128px);
+  height: auto;
+  object-fit: contain;
+}
+
 .certificate-card h3 {
   margin-bottom: 12px;
 }
