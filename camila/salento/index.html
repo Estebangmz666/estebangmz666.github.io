@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="Una aventura de dos por Salento, Quindío. Para Cami, con amor.">
+  <title>Salento Quest | Una aventura de dos</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="leia" viewBox="0 0 200 200">
+      <defs>
+      <radialGradient id="halo">
+      <stop stop-color="#f6dc9c"/>
+      <stop offset="1" stop-color="#7d5b2b"/>
+      </radialGradient>
+      <linearGradient id="fur" x2="0" y2="1">
+      <stop stop-color="#f6d396"/>
+      <stop offset="1" stop-color="#cb874b"/>
+      </linearGradient>
+      </defs>
+      <circle cx="100" cy="100" r="86" fill="#28271f" stroke="#e9b76c" stroke-width="2"/>
+      <circle cx="100" cy="100" r="77" fill="url(#halo)" opacity=".52"/>
+      <path d="M100 161C67 137 33 117 37 81c3-26 37-33 63-8 26-25 59-18 63 8 4 36-30 56-63 80Z" fill="#d57c57" stroke="#fad99a" stroke-width="3"/>
+      <path d="M57 78c-15-4-25 5-29 18-7 21-5 43 9 49 12 5 25-6 31-21l10-37ZM143 78c15-4 25 5 29 18 7 21 5 43-9 49-12 5-25-6-31-21l-10-37Z" fill="#a85e38" stroke="#6c422c" stroke-width="2"/>
+      <path d="M35 103c-4 17-2 29 7 33M47 94c-4 14-5 22-3 30M165 103c4 17 2 29-7 33M153 94c4 14 5 22 3 30" stroke="#e6a462" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M56 98c0-24 17-44 44-44s44 20 44 44c0 35-18 55-44 55s-44-20-44-55" fill="url(#fur)" stroke="#795137" stroke-width="2"/>
+      <path d="M65 75q8-17 26-19l-8 11 14-4-2 10" fill="#f7d693" stroke="#a77146" stroke-width="1.5"/>
+      <path d="M70 101q8-7 17 0m26 0q9-7 17 0" fill="none" stroke="#67452f" stroke-width="2.8" stroke-linecap="round"/>
+      <ellipse cx="79" cy="107" rx="6" ry="7.3" fill="#342319"/>
+      <ellipse cx="121" cy="107" rx="6" ry="7.3" fill="#342319"/>
+      <circle cx="81" cy="105" r="2" fill="#fff7e5"/>
+      <circle cx="123" cy="105" r="2" fill="#fff7e5"/>
+      <ellipse cx="100" cy="128" rx="24" ry="17" fill="#f8deab"/>
+      <path d="M91 121q9-7 18 0-1 10-9 10t-9-10" fill="#463023"/>
+      <path d="M100 131v4m-9 1q9 8 18 0" fill="none" stroke="#654536" stroke-width="2" stroke-linecap="round"/>
+      <path d="M93 149L107 149 104 160 96 160Z" fill="#c24642" stroke="#eec66a" stroke-width="2"/>
+      <circle cx="100" cy="161" r="5" fill="#f8d67f"/>
+      <path d="M100 19v16m-8-8h16M28 53v12m-6-6h12M172 53v12m-6-6h12" stroke="#fbe0a0" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      </svg>
+
+  <main class="shell">
+    <header class="top">
+      <a class="archive-link" href="../">← Volver al archivo</a>
+      <span class="stamp"><span aria-hidden="true">♡</span> CO-OP · 2 JUGADORES</span>
+    </header>
+
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <svg class="hero-art" viewBox="0 0 800 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <defs>
+      <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#537858"/>
+      <stop offset="1" stop-color="#c6bb79"/>
+      </linearGradient>
+      <linearGradient id="hill" x2="0" y2="1">
+      <stop stop-color="#64825e"/>
+      <stop offset="1" stop-color="#2f4c36"/>
+      </linearGradient>
+      </defs>
+      <rect width="800" height="300" fill="url(#sky)"/>
+      <circle cx="650" cy="63" r="43" fill="#e8cc86" opacity=".9"/>
+      <path d="M0 170 120 62 222 147 346 74 490 173 620 115 800 176V300H0Z" fill="#6b8465"/>
+      <path d="M0 207C160 160 231 201 335 166S513 177 604 150 757 198 800 182V300H0Z" fill="url(#hill)"/>
+      <path d="M0 250c130-64 221-43 340-30s180-19 263-10 122 33 197 13v77H0Z" fill="#263f2e"/>
+      <path d="M502 300c18-35 46-54 120-63 44-5 49-17 70-29-2 22-30 32-65 41-36 10-46 25-55 51Z" fill="#b6ad79" opacity=".7"/>
+      <g fill="#243e2b" stroke="#283c29" stroke-width="3" stroke-linecap="round">
+      <path d="M704 235Q700 133 717 45M757 250Q755 174 740 101M638 219Q635 140 641 89" fill="none"/>
+      <path d="M718 53q-50-30-75 1 31-9 75 4-24-50-44-21 22-3 44 21 18-52 36-29-17 1-36 29 42-29 67 3-38-8-67 0M739 108q-37-20-53 4 28-8 54-1-11-33-29-33 14 10 29 33 19-31 42-16-22 1-42 16 32-17 49 3-30-6-50 0M641 92q-28-24-48 0 28-7 48 4-16-35-32-29 19 8 32 29 14-35 32-28-18 8-32 28 28-22 51 0-25-4-51 4"/>
+      </g>
+      <g stroke="#513d2d" stroke-width="2">
+      <path d="M648 218v-30h49v30" fill="#dcad73"/>
+      <path d="m642 190 31-26 31 26" fill="#9d5945"/>
+      <path d="M681 218v-19h10v19" fill="#47654c"/>
+      <path d="M650 198h10v11h-10" fill="#e6dcb6"/>
+      </g>
+      <g fill="none" stroke="#e8dfb1" stroke-width="2" stroke-linecap="round">
+      <path d="m491 67 7-4 7 4m12-12 7-4 7 4"/>
+      </g>
+      </svg>
+      <div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="hero-content">
+        <p class="eyebrow">ESTEBAN → CAMI · QUINDÍO</p>
+        <h1 id="title">Salento<br><em>Quest.</em></h1>
+        <p class="hero-copy">Una aventura de dos. Completemos misiones, coleccionemos recuerdos y descubramos una recompensa que no se compra con oro.</p>
+        <a class="primary-button" href="#misiones">Vamos a la aventura <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-caption" aria-hidden="true">✦ &nbsp; Salento, Colombia</div>
+    </section>
+
+    <section class="hud" aria-label="Progreso de la aventura">
+      <div class="hudtop">
+        <div class="badge" id="level" aria-label="Nivel 1">1</div>
+        <div class="hudtext">
+          <div class="eyebrow level-label">NIVEL DEL GRUPO</div>
+          <h2 id="rank">Aventureros novatos</h2>
+          <p class="hint" id="next">Faltan 100 XP para subir de nivel.</p>
+        </div>
+        <div class="xps" id="xp">0 / 400 XP</div>
+      </div>
+      <div class="bar" id="progress" role="progressbar" aria-valuemin="0" aria-valuemax="400" aria-valuenow="0" aria-label="Experiencia hasta el nivel 5">
+        <div class="fill" id="fill"></div>
+      </div>
+      <div class="milestones" id="milestones">
+        <span>NIV 1</span><span>NIV 2</span><span>NIV 3</span><span>NIV 4</span><span>✦ NIV 5</span>
+      </div>
+    </section>
+
+    <section class="mission-section" id="misiones" aria-labelledby="missionTitle">
+      <header class="sectionhead">
+        <h2 id="missionTitle">Tablón de <em>misiones.</em></h2>
+        <p id="count">0 de 10 completadas</p>
+      </header>
+      <div class="filters" aria-label="Filtrar misiones" role="group">
+        <button type="button" class="filter" aria-pressed="true" data-filter="all">Todas</button>
+        <button type="button" class="filter" aria-pressed="false" data-filter="pending">Pendientes</button>
+        <button type="button" class="filter" aria-pressed="false" data-filter="done">Completadas</button>
+      </div>
+      <div class="quests" id="quests" aria-label="Misiones"></div>
+    </section>
+
+    <section class="relic" id="relic" aria-labelledby="relicTitle">
+      <div class="relic-ico" id="relicIcon" aria-hidden="true">🔒</div>
+      <div class="relic-content">
+        <div class="eyebrow legend" id="rarity">✦ RECOMPENSA LEGENDARIA · NIVEL 5</div>
+        <h2 id="relicTitle">Reliquia desconocida</h2>
+        <p id="relicText">Completen 8 misiones para abrir el cofre. Algo muy especial espera al final.</p>
+        <button type="button" id="claim" class="primary-button claim" hidden>Abrir cofre ✦</button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="footer-copy">
+        <span class="footer-heart" aria-hidden="true">♡</span>
+        <p>Sin prisa: la mejor misión es pasarla bien juntos.</p>
+        <p class="signature">Con amor, Esteban.</p>
+      </div>
+      <div class="save-info">
+        <span>El progreso se guarda en este navegador.</span>
+        <button type="button" class="reset" id="reset">Reiniciar partida</button>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" aria-live="polite" role="status"></div>
+
+  <dialog id="reward" aria-labelledby="rewardTitle">
+    <div class="eyebrow legend">✦ OBJETO LEGENDARIO OBTENIDO ✦</div>
+    <svg class="portrait" viewBox="0 0 200 200" role="img" aria-label="Leia, una cocker spaniel dorada dentro de un corazón"><use href="#leia"/></svg>
+    <h2 id="rewardTitle">Corazón <em>de Leia.</em></h2>
+    <p><em>Una reliquia que contiene el amor incondicional de la guardiana de los dos.</em></p>
+    <p class="reward-stats">+∞ cariño · +100 ternura</p>
+    <p>Habilidad pasiva: «Hogar es donde estamos juntos».</p>
+    <p class="fine">No se vende, no se intercambia, no se pierde.</p>
+    <button type="button" class="primary-button close" id="close">Guardar en el inventario ♡</button>
+  </dialog>
+</body>
+</html>

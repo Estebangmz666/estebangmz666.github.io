@@ -88,6 +88,7 @@ h1 em { color: var(--accent); }
 
 .birthday { background: #f4e0e5; color: #803f52; }
 .flowers { background: #f7e8bb; color: #76500e; }
+.salento { background: #e3e8d4; color: #465b31; }
 time { font-size: .78rem; }
 .entry h4 { font: 400 clamp(1.55rem, 5vw, 2rem)/1.1 Georgia, serif; margin: .25rem 0; }
 .entry p { color: var(--muted); margin: .4rem 0 .85rem; line-height: 1.5; }
